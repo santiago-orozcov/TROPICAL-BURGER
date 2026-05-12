@@ -1,0 +1,346 @@
+/* ═══════════════════════════════════════
+   MENU MODULE
+   ═══════════════════════════════════════ */
+
+.menu {
+  padding: var(--space-xl) 0;
+  background: var(--clr-bg);
+}
+
+.menu-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* ── CATEGORY TABS ───────────────────────── */
+.menu-tabs {
+  display: flex;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  background: var(--clr-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--clr-border);
+}
+
+.menu-tab {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-white-60);
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  transition: color var(--t-fast), background var(--t-fast);
+}
+
+.menu-tab.active {
+  color: var(--clr-bg);
+  background: var(--clr-gold);
+}
+
+.menu-tab:not(.active):hover {
+  color: var(--clr-white);
+}
+
+/* ── CATEGORY SECTION ────────────────────── */
+.menu-category {
+  margin-bottom: var(--space-lg);
+  display: none;
+}
+
+.menu-category.visible {
+  display: block;
+  animation: fadeIn 0.3s var(--ease-out);
+}
+
+.menu-category-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.menu-category-label span {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+}
+
+.menu-category-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--clr-border);
+}
+
+/* ── CARDS GRID ──────────────────────────── */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1px;
+  background: var(--clr-border);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+/* Hamburguesas: 3 cols + featured layout */
+.menu-grid--featured {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.menu-grid--featured .menu-card:first-child {
+  grid-column: 1 / -1;
+}
+
+/* ── CARD ─────────────────────────────────── */
+.menu-card {
+  position: relative;
+  background: var(--clr-bg-2);
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: background var(--t-fast);
+  overflow: hidden;
+}
+
+.menu-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--clr-gold-dim);
+  opacity: 0;
+  transition: opacity var(--t-med);
+}
+
+.menu-card:hover::before {
+  opacity: 1;
+}
+
+/* Featured card (first hamburguesa) */
+.menu-grid--featured .menu-card:first-child {
+  padding: 2rem;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  background: var(--clr-bg-3);
+}
+
+.menu-grid--featured .menu-card:first-child .menu-card-image {
+  width: 220px;
+  height: 180px;
+  flex-shrink: 0;
+}
+
+/* ── CARD IMAGE ──────────────────────────── */
+.menu-card-image {
+  width: 90px;
+  height: 90px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--clr-surface);
+}
+
+.menu-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-slow) var(--ease-out);
+}
+
+.menu-card:hover .menu-card-image img {
+  transform: scale(1.08);
+}
+
+.menu-card-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  background: var(--clr-surface);
+}
+
+/* ── CARD BODY ───────────────────────────── */
+.menu-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.menu-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.menu-card-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--clr-white);
+  line-height: 1.1;
+}
+
+.menu-grid--featured .menu-card:first-child .menu-card-name {
+  font-size: 1.6rem;
+}
+
+.menu-card-badge {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-bg);
+  background: var(--clr-gold);
+  padding: 0.2rem 0.5rem;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.menu-card-desc {
+  font-size: 0.8rem;
+  color: var(--clr-white-30);
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.menu-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-card-price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-gold);
+  letter-spacing: -0.01em;
+}
+
+.menu-card-cta {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--clr-white-30);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color var(--t-fast);
+}
+
+.menu-card:hover .menu-card-cta {
+  color: var(--clr-gold);
+}
+
+/* ── EXTRAS GRID ─────────────────────────── */
+.extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1px;
+  background: var(--clr-border);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.extra-card {
+  background: var(--clr-bg-2);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background var(--t-fast);
+}
+
+.extra-card:hover {
+  background: var(--clr-surface);
+}
+
+.extra-card-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--clr-white-60);
+}
+
+.extra-card-price {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--clr-gold);
+}
+
+/* ── KEYFRAMES ───────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── MOBILE ──────────────────────────────── */
+@media (max-width: 900px) {
+  .menu-grid--featured {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-grid--featured .menu-card:first-child {
+    flex-direction: column;
+  }
+
+  .menu-grid--featured .menu-card:first-child .menu-card-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .menu-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-tabs {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .menu-tab {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+/* ── TYPOGRAPHY FIX: Poppins para body text en menú ── */
+.menu-card-desc,
+.menu-card-cta,
+.menu-tab,
+.extra-card-name {
+  font-family: var(--font-body);
+}
