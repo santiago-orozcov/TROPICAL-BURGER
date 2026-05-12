@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍔 Tropical Burger — Sitio Web Oficial
 
 Sitio web profesional para **Tropical Burger**, construido con **Vite + Vanilla JS** y arquitectura modular.
@@ -137,3 +138,7 @@ El proyecto puede desplegarse en:
 npm run build
 # Subir carpeta dist/ a tu hosting
 ```
+=======
+# TROPICAL-BURGER
+LANDING PAGE DE TROPICAL BURGER
+>>>>>>> e677f88e5ba29c8d9bbc180d57298b97a2d7e8a2
