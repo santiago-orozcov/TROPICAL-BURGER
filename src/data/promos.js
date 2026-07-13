@@ -80,7 +80,7 @@ export const CONTACT = {
   whatsapp: '593979487721',
   whatsappMsg: 'Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%8D%94',
   phone: '+593 97 948 7721',
-  instagram: 'https://instagram.com/REEMPLAZAR_CON_LINK_REAL',
-  facebook:  'https://facebook.com/REEMPLAZAR_CON_LINK_REAL',
-  tiktok:    'https://tiktok.com/@REEMPLAZAR_CON_LINK_REAL',
+  instagram: 'https://www.instagram.com/tropicalburger__?igsh=ZG5neWR1dHM3MTI1',
+  facebook:  'https://www.facebook.com/share/18dKu2ybkQ/?mibextid=wwXIfr',
+  tiktok:    'https://www.tiktok.com/@tropicalburger?_r=1&_t=ZS-96JFENF4Hmq',
 };

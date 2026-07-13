@@ -74,7 +74,7 @@ export const MENU_ITEMS = [
     image: 'IMG/chezzy_duo.jpeg',
     badge: 'Viernes ✦',
     description: 'El combo estrella de los viernes. Pensado para compartir o atacar solo.',
-    ingredients: ['Dos Tropical Cheezy Burger','Papas grandes','Bebida 2L a elección'],
+    ingredients: ['Dos Tropical Cheezy Burger'],
   },
 
   // ── EXTRAS & BEBIDAS ──────────────────────────────────────────────

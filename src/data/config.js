@@ -12,9 +12,9 @@ export const siteConfig = {
 
   social: {
     whatsapp: 'https://wa.me/593979487721?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%8D%94',
-    instagram: 'https://www.instagram.com/tropical_burger__',   // ← actualizar con link real
-    facebook:  'https://www.facebook.com/tropicalburger',        // ← actualizar con link real
-    tiktok:    'https://www.tiktok.com/@tropical_burger',        // ← actualizar con link real
+    instagram: 'https://www.instagram.com/tropicalburger__?igsh=ZG5neWR1dHM3MTI1',   // ← actualizar con link real
+    facebook:  'https://www.facebook.com/share/18dKu2ybkQ/?mibextid=wwXIfr',        // ← actualizar con link real
+    tiktok:    'https://www.tiktok.com/@tropicalburger?_r=1&_t=ZS-96JFENF4Hmq',        // ← actualizar con link real
   },
 
   hours: [
