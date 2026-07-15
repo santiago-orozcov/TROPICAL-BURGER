@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   // Raíz del proyecto
+  base: '/TROPICAL-BURGER/',
   root: '.',
 
   // Assets públicos (imágenes, favicon, etc.)
