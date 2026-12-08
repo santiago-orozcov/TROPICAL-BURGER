@@ -25,7 +25,7 @@ export const siteConfig = {
 
   meta: {
     description: 'Tropical Burger: hamburguesas artesanales con carne mixta, quesos premium, piña caramelizada y panes a elección. Pide ahora por WhatsApp.',
-    ogImage: '/IMG/logo-circular.png',
+    ogImage: 'IMG/logo-circular.png',
     locale: 'es_EC',
   },
 };
